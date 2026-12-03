@@ -1,0 +1,39 @@
+.container_1 {
+  min-height: 550px;
+}
+.container_4 {
+  max-width: 500px;
+}
+section,
+#course,
+#About,
+#con {
+  scroll-margin-top: 56px;
+}
+.course-card-1,
+.course-card-2,
+.course-card-3,
+.course-card-4 {
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.course-card-1:hover,
+.course-card-2:hover,
+.course-card-3:hover,
+.course-card-4:hover {
+  transform: translateY(-5px);
+}
+.course-card-1:hover {
+  box-shadow: 0 1px 1rem mediumseagreen !important;
+}
+.course-card-2:hover {
+  box-shadow: 0 1px 1rem dodgerblue !important;
+}
+.course-card-3:hover {
+  box-shadow: 0 1px 1rem rgb(255, 193, 7) !important;
+}
+.course-card-4:hover {
+  box-shadow: 0 1px 1rem rgb(220, 53, 69) !important;
+}
